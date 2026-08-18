@@ -2,7 +2,8 @@ const http = require('http');
 const fs = require('fs');
 const querystring = require('querystring');
 
-const DB_FILE = './ads_data.json';
+const DB_FILE = '/tmp/ads_data.json';
+
 
 if (!fs.existsSync(DB_FILE)) {
     const initialAds = [
